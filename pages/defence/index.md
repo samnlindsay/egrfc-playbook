@@ -49,24 +49,40 @@ Priority is to secure the A/B/C positions. The 9 can sweep behind the ruck to or
 
 ## Defensive Shape
 
-Two main defensive strategies take space away from the opposition in different ways:
+Two main defensive strategies take space away from the opposition in different ways -- a drift defence (**Nail**) pushes the opposition towards an edge
+and a blitz defence (**Hammer**) attempts to keep them there.
 
-- **Nail 📌**: A drift defence, stays on the inside shoulder of attacking players forcing them to pass or run wide. This allows defenders to shift across once their opposite man has passed, and eventually use the touch line as an extra defender.
-- **Hammer 🔨**: A blitz defence, aggressively rushes up to stop the attack behind the gain line and before it can get wide.
+### Nail
 
-### Nail 📌
-<img src="{{ '/assets/images/defence/nail1.png' | relative_url }}" style="width:100%; height: auto;"/>
+<div style="float: right; width: 65%; margin-left: 10px;">
+    <img src="{{ '/assets/images/defence/nail1.png' | relative_url }}" style="width:100%; height: auto;"/>
+    <img src="{{ '/assets/images/defence/nail2.png' | relative_url }}" style="width:100%; height: auto;"/>
+</div>
 
-In the middle of the pitch, we typically want this defensive shape, looking to come forward together and tackle our opposite man on our outside shoulder. We trust our teammate inside to cover their man, and to disrupt your ruck after you make a tackle. Once your opponent has passed the ball, you can "Push" your outside man and drift onto the next attacker.
+In the middle of the pitch, we typically want to push the opposition towards an edge, staying connected and on the inside shoulder of the attackers, pushing them wide or to take contact. 
 
-<img src="{{ '/assets/images/defence/nail2.png' | relative_url }}" style="width:100%; height: auto;"/>
+Once the ball has passed the inside defenders, they can call **"Push"** and drift onto the next attacker, allowing the whole line to track the play across the pitch towards the touch line.
 
-### Hammer 🔨
-<img src="{{ '/assets/images/defence/hammer1.png' | relative_url }}" style="width:100%; height: auto;"/>
+We trust our teammate inside to cover their man, and to be first to support the ruck after your tackle.
 
-Typically when the opposition is trying to play infield from an edge, we want this defensive shape, looking to close off their space and force them to make an error or to carry back into traffic around the ruck. A single defender will be identified as the "hammer" and will aggressively rush up to stop the attack, while teammates either side have to make sure to support and not to leave significant gaps.
+<br style="clear: both;" />
 
-<img src="{{ '/assets/images/defence/hammer2.png' | relative_url }}" style="width:100%; height: auto;"/>
+### Hammer
+
+<div style="float: left; width: 65%; margin-right: 10px;">
+    <img src="{{ '/assets/images/defence/hammer1.png' | relative_url }}" style="width:100%; height: auto;"/>
+    <img src="{{ '/assets/images/defence/hammer2.png' | relative_url }}" style="width:100%; height: auto;"/>
+</div>
+    
+
+Typically when the opposition is trying to play infield from an edge, we want to close off their width and contain them, close to the previous ruck and into a strong, connected defensive line.
+
+A single defender will be identified as the "hammer" and will aggressively rush up to stop the attack, while teammates either side have to make sure to support and not to leave significant gaps.
+
+This puts pressure on the first and second receivers, cutting off their passing options and forcing them into hurried decisions or mistakes.
+
+
+<br style="clear: both;" />
 
 ## Key Terms
 
