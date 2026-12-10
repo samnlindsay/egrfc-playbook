@@ -15,13 +15,13 @@ nav_order: 32
 - TOC
 {:toc}
 
-## 3-3-2 structure
+<!-- ## 1-3-3-1 structure
 
 <div style="float: left; width:60%; margin-right: 40px;">
     <img src="{{ '/assets/images/scrum/scrum.png' | relative_url }}" style="width: 100%; height: auto;"/>
 </div>
 
-Once the scrum is complete, we should aim to establish our [3-3-2](../../attack#3-3-2-structure) pattern quickly as we transition to open phase play, led by the number 8 and flankers.
+Once the scrum is complete, we should aim to establish our [1-3-3-1](../../attack#1-3-3-1-structure) pattern quickly as we transition to open phase play, led by the number 8 and flankers.
 
 <br style="clear:both;" />
 
@@ -36,7 +36,7 @@ Typically, the ball will be played through the backs, with 8 and 7 expected to f
 <details>
 <summary>Example - 12 carry off 9</summary>
     <img src="{{ '/assets/images/scrum/scrum-backs-midfield.gif' | relative_url }}" style="width: 100%; max-width:500px; height: auto; margin-left:20px;"/>
-</details>
+</details> -->
 
 ## Plays off scrum (or maul) &nbsp; <span class="badge-new">NEW</span>
 
