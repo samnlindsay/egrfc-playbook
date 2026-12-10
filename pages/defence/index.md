@@ -45,7 +45,28 @@ section: Defence
 
 Priority is to secure the A/B/C positions. The 9 can sweep behind the ruck to organise, while the 10 and 15 drop deep to cover the backfield.
 
-<img src="{{ '/assets/images/defensiveline.png' | relative_url }}" style="width:100%; height: auto;"/>
+<img src="{{ '/assets/images/defence/defensiveline.png' | relative_url }}" style="width:100%; height: auto;"/>
+
+## Defensive Shape
+
+Two main defensive strategies take space away from the opposition in different ways:
+
+- **Nail 📌**: A drift defence, stays on the inside shoulder of attacking players forcing them to pass or run wide. This allows defenders to shift across once their opposite man has passed, and eventually use the touch line as an extra defender.
+- **Hammer 🔨**: A blitz defence, aggressively rushes up to stop the attack behind the gain line and before it can get wide.
+
+### Nail 📌
+<img src="{{ '/assets/images/defence/nail1.png' | relative_url }}" style="width:100%; height: auto;"/>
+
+In the middle of the pitch, we typically want this defensive shape, looking to come forward together and tackle our opposite man on our outside shoulder. We trust our teammate inside to cover their man, and to disrupt your ruck after you make a tackle. Once your opponent has passed the ball, you can "Push" your outside man and drift onto the next attacker.
+
+<img src="{{ '/assets/images/defence/nail2.png' | relative_url }}" style="width:100%; height: auto;"/>
+
+### Hammer 🔨
+<img src="{{ '/assets/images/defence/hammer1.png' | relative_url }}" style="width:100%; height: auto;"/>
+
+Typically when the opposition is trying to play infield from an edge, we want this defensive shape, looking to close off their space and force them to make an error or to carry back into traffic around the ruck. A single defender will be identified as the "hammer" and will aggressively rush up to stop the attack, while teammates either side have to make sure to support and not to leave significant gaps.
+
+<img src="{{ '/assets/images/defence/hammer2.png' | relative_url }}" style="width:100%; height: auto;"/>
 
 ## Key Terms
 
@@ -55,7 +76,7 @@ Priority is to secure the A/B/C positions. The 9 can sweep behind the ruck to or
 | Push | Inside man has the player and you can focus on next player outside of the ball |
 | Concede | Drift defence where we are short of players and concede ground until numbers are on our side |
 | Load, Smash | Getting set and off the line together |
-| Wall | Drift defence |
+| Nail | Drift defence |
 | Hammer | Blitz defence |
 
 ## Tackle Focus

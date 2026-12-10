@@ -15,7 +15,7 @@ nav_order: 313
 - TOC
 {:toc}
 
-A summary of the key words and phrases used in the lineout.
+$$A summary of the key words and phrases used in the lineout.
 
 ### [Formations](../attack#formations--new)
 
